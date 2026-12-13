@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QR Code — Discrete</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="system minimal" style="--stage-h: 492px">
+  <div class="frame">
+
+    <header class="site-header">
+      <a class="logo" href="index.html">Di    <i>scr</i>     ete</a>
+      <a class="sub" href="index.html">Archive  of  Encoded  Information</a>
+      <a class="count" href="index.html">005  Systems</a>
+      <a class="back" href="index.html">← All systems</a>
+    </header>
+
+
+    <div class="stage" data-view="interact">
+      <div class="stage-tabs"><button class="pill" data-view="object">Object</button><button class="pill on" data-view="interact">Interact</button></div>
+      <figure class="hero"><img class="crop-qr" src="images/qr-hero.png" alt="QR code"></figure>
+      <div class="stage-inter">
+          <div class="ibox qr-box">
+      <div class="ihead caps"><span>QR Code / Structural Analysis</span><span>Select Component</span></div>
+      <div class="qr-stage"><div class="qr-grid" role="img" aria-label="QR code that reads DISCRETE"></div></div>
+      <div class="qr-pills">
+        <button class="pill" data-k="finder">01 / Finder Patterns</button>
+        <button class="pill" data-k="timing">02 / Timing Patterns</button>
+        <button class="pill" data-k="data">03 / Data Modules</button>
+        <button class="pill" data-k="ec">04 / Error Correction</button>
+      </div>
+      <div class="qr-desc"><h5 class="caps"></h5><p></p></div>
+    </div>
+      </div>
+    </div>
+
+
+    <div class="info">
+      <div class="info-head"><span>QR Code</span><span>Masahiro Hara, DENSO</span><span>1994</span></div>
+
+      <div class="row open">
+        <button class="row-btn" aria-expanded="true"><span>01</span><span>Overview</span><span></span></button>
+        <div class="row-body">
+          <p>1994 / Japan / DENSO / Masahiro Hara</p>
+          <p>Patterns for Machines. A two-dimensional barcode that encodes information through patterns of black and white squares, allowing machines to read data through optical scanning.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="row-btn static"><span>02</span><span>Category</span><span class="sub"><span>02.1</span><span>Scan</span></span></div>
+      </div>
+      <div class="row">
+        <button class="row-btn" aria-expanded="false"><span>03</span><span>Origin</span><span></span></button>
+        <div class="row-body">
+          <p>Developed in 1994 by Masahiro Hara and his team at DENSO in Japan, QR codes were originally designed to track automotive parts. Unlike traditional barcodes, QR codes could store more information and be scanned quickly from multiple directions.</p>
+        </div>
+      </div>
+      <div class="row">
+        <button class="row-btn" aria-expanded="false"><span>04</span><span>Mechanism</span><span></span></button>
+        <div class="row-body">
+          <p>QR codes organize binary data into black and white square modules. Three large finder patterns help scanners detect their position and orientation. Error correction allows information to be recovered even when part of the code is damaged.</p>
+        </div>
+      </div>
+      <div class="row">
+        <button class="row-btn" aria-expanded="false"><span>05</span><span>Reference</span><span></span></button>
+        <div class="row-body">
+          <ul class="plain">
+            <li><a href="https://www.qrcode.com/en/history/" target="_blank" rel="noopener">DENSO WAVE — History of QR Code</a></li>
+            <li><a href="https://www.qrcode.com/en/about/" target="_blank" rel="noopener">DENSO WAVE — About QR Code</a></li>
+            <li><a href="https://www.qrcode.com/en/about/error_correction.html" target="_blank" rel="noopener">DENSO WAVE — Error Correction</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+
+    <nav class="related" aria-label="Related systems">
+      <div class="rel-head"><span>Related Systems</span></div>
+      <a class="rel-row" href="punched.html"><span>004</span><span>Punched Card</span><span>Mechanical Reading → Optical Scanning</span></a>
+      <a class="rel-row" href="printer.html"><span>003</span><span>Dot Matrix</span><span>Printed Characters → Encoded Data</span></a>
+      <a class="rel-row" href="braille.html"><span>001</span><span>Braille</span><span>Human Touch → Machine Vision</span></a>
+    </nav>
+
+  </div>
+
+  <div class="nav-layer">
+    <div class="panel left" id="indexPanel">
+      <button class="panel-tab" data-toggle="indexPanel" aria-expanded="false">
+        <span class="caps">Index</span>
+        <span class="burger"><i></i><i></i><i></i></span>
+      </button>
+      <nav class="panel-body index-list caps">
+        <a href="index.html"><span>000</span><span>Archive</span></a>
+        <a href="braille.html"   data-key="braille"><span>001</span><span>Braille</span></a>
+        <a href="morse.html"     data-key="morse"><span>002</span><span>Morse Code</span></a>
+        <a href="printer.html" data-key="dotmatrix"><span>003</span><span>Dot Matrix Printer</span></a>
+        <a href="punched.html"   data-key="punched"><span>004</span><span>Punched Card</span></a>
+        <a href="qr.html" aria-current="page"        data-key="qr"><span>005</span><span>QR Code</span></a>
+      </nav>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

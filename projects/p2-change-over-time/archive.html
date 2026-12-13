@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Archive — Dear Earth,</title>
+  <link rel="stylesheet" href="https://use.typekit.net/kzd5rrw.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="archive.css">
+</head>
+<body class="archive-page">
+
+
+  <div class="scene" aria-hidden="true">
+    <div class="scene__bloom"></div>
+    <div class="scene__wedge scene__wedge--top"></div>
+    <div class="scene__wedge scene__wedge--bottom"></div>
+    <div class="scene__panel scene__panel--left"></div>
+    <div class="scene__panel scene__panel--right"></div>
+    <div class="scene__slit"></div>
+    <div class="scene__flare"></div>
+  </div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="tint" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="shade" aria-hidden="true"></div>
+
+
+  <header class="archive-top">
+    <a class="archive-top__back" href="index.html">← Back to live</a>
+    <div class="archive-top__center">
+      <h1 class="archive-top__title">Archive</h1>
+      <p class="archive-top__sub">Every message left for Earth, kept by question.</p>
+    </div>
+    <p class="archive-top__total"><span id="total">0</span> responses</p>
+  </header>
+
+
+  <main class="folders" id="folders"></main>
+
+
+  <div class="viewer" id="viewer">
+    <div class="viewer__window">
+      <div class="viewer__head">
+        <div>
+          <p class="viewer__number" translate="no"><span id="viewer-number">1</span>/48</p>
+          <h2 class="viewer__question" id="viewer-question">Question</h2>
+        </div>
+        <button class="viewer__close" id="viewer-close" aria-label="Close">×</button>
+      </div>
+      <ul class="viewer__list" id="viewer-list"></ul>
+    </div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="archive.js"></script>
+</body>
+</html>

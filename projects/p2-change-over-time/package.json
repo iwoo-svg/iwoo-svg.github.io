@@ -1,0 +1,12 @@
+{
+  "name": "dear-earth",
+  "version": "1.0.0",
+  "description": "Dear Earth, a live record of humanity's last answers",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Morse Code — Discrete</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="system minimal" style="--stage-h: 400px">
+  <div class="frame">
+
+    <header class="site-header">
+      <a class="logo" href="index.html">Di    <i>scr</i>     ete</a>
+      <a class="sub" href="index.html">Archive  of  Encoded  Information</a>
+      <a class="count" href="index.html">005  Systems</a>
+      <a class="back" href="index.html">← All systems</a>
+    </header>
+
+
+    <div class="stage" data-view="interact">
+      <div class="stage-tabs"><button class="pill" data-view="object">Object</button><button class="pill on" data-view="interact">Interact</button></div>
+      <figure class="hero"><img src="images/morse-hero.png" alt="Morse telegraph key"></figure>
+      <div class="stage-inter">
+          <div class="morse-box">
+      <label class="caps" for="morseIn">Message input</label>
+      <input id="morseIn" type="text" maxlength="60" autocomplete="off" spellcheck="false">
+      <p class="out-lbl caps">Morse output</p>
+      <div class="morse-out" id="morseOut" aria-live="polite"></div>
+    </div>
+      </div>
+    </div>
+
+
+    <div class="info">
+      <div class="info-head"><span>Morse Code</span><span>Samuel Morse &amp; Alfred Vail</span><span>1830s</span></div>
+
+      <div class="row open">
+        <button class="row-btn" aria-expanded="true"><span>01</span><span>Overview</span><span></span></button>
+        <div class="row-body">
+          <p>1830s–1840s / United States / Samuel Morse &amp; Alfred Vail</p>
+          <p>Language Through Time. A communication system that transforms letters into sequences of short and long signals, allowing information to travel across distances.</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="row-btn static"><span>02</span><span>Category</span><span class="sub"><span>02.1</span><span>Signal</span></span></div>
+      </div>
+      <div class="row">
+        <button class="row-btn" aria-expanded="false"><span>03</span><span>Origin</span><span></span></button>
+        <div class="row-body">
+          <p>Developed alongside the electrical telegraph in the 1830s and 1840s, Morse code enabled messages to be transmitted through electrical signals. In 1844, Morse demonstrated long-distance telegraph communication between Washington, D.C., and Baltimore.</p>
+        </div>
+      </div>
+      <div class="row">
+        <button class="row-btn" aria-expanded="false"><span>04</span><span>Mechanism</span><span></span></button>
+        <div class="row-body">
+          <p class="mech-sub">Dots, Dashes, and Duration</p><p>Each character is represented by a sequence of dots (short signals) and dashes (long signals). The timing and pauses between signals determine how a message is interpreted.</p>
+        </div>
+      </div>
+      <div class="row">
+        <button class="row-btn" aria-expanded="false"><span>05</span><span>Reference</span><span></span></button>
+        <div class="row-body">
+          <ul class="plain">
+            <li><a href="https://www.britannica.com/topic/Morse-Code" target="_blank" rel="noopener">Encyclopaedia Britannica — Morse Code</a></li>
+            <li><a href="https://www.loc.gov/collections/samuel-morse-papers/about-this-collection/" target="_blank" rel="noopener">Library of Congress — Samuel F. B. Morse Papers</a></li>
+            <li><a href="https://www.itu.int/rec/R-REC-M.1677/en" target="_blank" rel="noopener">International Telecommunication Union — International Morse Code</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+
+    <nav class="related" aria-label="Related systems">
+      <div class="rel-head"><span>Related Systems</span></div>
+      <a class="rel-row" href="braille.html"><span>001</span><span>Braille</span><span>Time → Space</span></a>
+      <a class="rel-row" href="printer.html"><span>003</span><span>Dot Matrix</span><span>Signal → Physical Mark</span></a>
+      <a class="rel-row" href="punched.html"><span>004</span><span>Punched Card</span><span>Sequence → Position</span></a>
+    </nav>
+
+  </div>
+
+  <div class="nav-layer">
+    <div class="panel left" id="indexPanel">
+      <button class="panel-tab" data-toggle="indexPanel" aria-expanded="false">
+        <span class="caps">Index</span>
+        <span class="burger"><i></i><i></i><i></i></span>
+      </button>
+      <nav class="panel-body index-list caps">
+        <a href="index.html"><span>000</span><span>Archive</span></a>
+        <a href="braille.html"   data-key="braille"><span>001</span><span>Braille</span></a>
+        <a href="morse.html" aria-current="page"     data-key="morse"><span>002</span><span>Morse Code</span></a>
+        <a href="printer.html" data-key="dotmatrix"><span>003</span><span>Dot Matrix Printer</span></a>
+        <a href="punched.html"   data-key="punched"><span>004</span><span>Punched Card</span></a>
+        <a href="qr.html"        data-key="qr"><span>005</span><span>QR Code</span></a>
+      </nav>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Discrete — Archive of Encoded Information</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="landing">
+  <div class="frame">
+
+
+    <div class="layer bg-layer">
+      <div class="bg-stage" aria-hidden="true">
+      <img data-key="braille"   src="images/braille-1.png" alt="">
+      <img data-key="morse"     src="images/morse.png"     alt="">
+      <img data-key="dotmatrix" src="images/dotmatrix.png" alt="">
+      <img data-key="punched"   src="images/punched.png"   alt="">
+      <img data-key="qr"        src="images/qr.png"        alt="">
+    </div>
+    </div>
+
+    <div class="layer strip-layer">
+      <div class="strip" id="strip"><div class="strip-track" id="stripTrack"></div></div>
+    </div>
+
+    <div class="layer top-layer">
+      <header class="site-header">
+      <a class="logo" href="index.html">Di    <i>scr</i>     ete</a>
+      <p class="sub">Archive  of  Encoded  Information</p>
+      <p class="count">005  Systems</p>
+    </header>
+    </div>
+
+    <div class="layer mid-layer">
+
+    <div class="panel left" id="indexPanel">
+      <button class="panel-tab" data-toggle="indexPanel" aria-expanded="false">
+        <span class="caps">Index</span>
+        <span class="burger"><i></i><i></i><i></i></span>
+      </button>
+      <nav class="panel-body index-list caps">
+        <a href="index.html" aria-current="page"><span>000</span><span>Archive</span></a>
+        <a href="braille.html"   data-key="braille"><span>001</span><span>Braille</span></a>
+        <a href="morse.html"     data-key="morse"><span>002</span><span>Morse Code</span></a>
+        <a href="printer.html" data-key="dotmatrix"><span>003</span><span>Dot Matrix Printer</span></a>
+        <a href="punched.html"   data-key="punched"><span>004</span><span>Punched Card</span></a>
+        <a href="qr.html"        data-key="qr"><span>005</span><span>QR Code</span></a>
+      </nav>
+    </div>
+
+
+    <div class="panel right" id="aboutPanel">
+      <button class="panel-tab" data-toggle="aboutPanel" aria-expanded="false">
+        <span class="caps">About</span>
+      </button>
+      <div class="panel-body about-text">
+        <p>How does a simple mark become information?</p>
+        <p>DISCRETE explores five systems of communication and
+           information: Braille, Morse code, dot matrix printing,
+            punched cards, and QR codes.</p>
+          <p>The word discrete refers to separate, individual elements that come together to form a larger system. Although each of these five systems works differently, they all share the same principle: simple units can be arranged to create meaning, whether through touch, sound, print, or machine-readable patterns.</p>
+          </div>
+    </div>
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
